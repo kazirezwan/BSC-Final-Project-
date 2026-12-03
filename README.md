@@ -1,20 +1,19 @@
 # RezzyStyle: Online Shopping Web Application (MERN)
 
-**BSc final-year project by Kazi Rezwan Rashid**  
-Department of Computer Science and Engineering, Jahangirnagar University
+**BSc final-year project by Kazi Rezwan Rashid**
 
 | | |
 |---|---|
-| **Author** | Kazi Rezwan Rashid (roll 160024) |
+| **Roll number** | 160024 |
 | **Supervisor** | Prof. Dr. Md. Golam Moazzam |
 | **Course** | CSE-480 B.Sc. Project Work |
 | **Programme** | B.Sc. (Honours) in Computer Science and Engineering |
-| **Institution** | Jahangirnagar University, Savar, Dhaka, Bangladesh |
+| **Institution** | Department of CSE, Jahangirnagar University, Savar, Dhaka, Bangladesh |
 | **Report title** | *Online Fashion Store using Web Application* |
 | **Type** | Individual project |
 | **Documents** | [Project report (PDF)](BSc_Final_Project_Report.pdf) · [Final presentation (PPTX)](Rezzystyle_Final_presentation.pptx) |
 
-RezzyStyle is a full-stack online clothing store built with the MERN stack (MongoDB, Express.js, React.js, Node.js) and Redux. It has a Bangladeshi fashion catalogue and seasonal collections (Eid, Pohela Baishakh, Gents, Girls, Kids). Customers can browse, search, review and buy products. Administrators can manage products, users and orders from a dashboard.
+RezzyStyle is a full-stack online clothing store for the Bangladeshi market, built with the MERN stack (MongoDB, Express.js, React.js, Node.js) and Redux.
 
 ## Abstract
 
@@ -32,7 +31,7 @@ I planned, designed, built and documented RezzyStyle as my individual BSc projec
 
 ## Features
 
-- Product catalogue with seasonal collections (Eid, Baishakhi) and category pages (Gents, Girls, Kids)
+- Seasonal and category collection pages with a Bangladeshi clothing catalogue
 - Product search, pagination, top-rated product carousel
 - Product reviews and ratings
 - Shopping cart and a multi-step checkout (shipping → payment method → place order)
